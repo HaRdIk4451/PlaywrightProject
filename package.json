@@ -1,0 +1,37 @@
+{
+  "name": "playwright-partnerportal",
+  "version": "1.0.0",
+  "description": "This repository contains automated end-to-end tests for the **PartnerPortal** application using [Playwright](https://playwright.dev/). The project follows the **Page Object Model (POM)** pattern for better maintainability and scalability.",
+  "main": "index.js",
+  "scripts": {
+    "clean:allure": "rmdir /s /q allure-results allure-report",
+    "test:allure": "npm run clean:allure && playwright test && allure serve"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.5.0",
+    "allure": "^3.8.2",
+    "allure-commandline": "^2.41.0",
+    "allure-playwright": "^3.8.0",
+    "dotenv": "^17.3.1",
+    "otplib": "^13.3.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.3.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hardik-gwa/PartnerPortal-PlayWright.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hardik-gwa/PartnerPortal-PlayWright/issues"
+  },
+  "homepage": "https://github.com/hardik-gwa/PartnerPortal-PlayWright#readme"
+}
